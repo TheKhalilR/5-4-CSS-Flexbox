@@ -4,28 +4,58 @@
     <meta charset="utf-8" />
     <title>Unit 4 - Flexbox</title>
     <style>
+      .book-contain{
+        background-color:brown;
+        display: flex;
+        height:400px;
+        justify-content: space-around;
+        align-items: center;
+      }
+        
+      .Child{
+        background-color: cadetblue;
+        width: 200px;
+      }
+      .Sea{
+        background-color:coral;
+        display: grid;
+        height:400px;
+        justify-content: space-around;
+        align-items: center;
+      }
+      .Book{
+        background-color:chartreuse;
+        
+      }
     </style>
   </head>
   <body>
     <h1>Cozy Reads</h1>
 
+    <div class="book-contain">
+
       <img
         src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1654581271i/61242426.jpg"
         width="200"
+        class="Child"
       />
-      <p>
+      <p class="Child">
         It’s not easy to build a coffee shop in a place that has never had
         coffee before. #CozyFantasy
       </p>
+</div>
 
+<div class="Sea">
     <img
       src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1569514209i/45047384.jpg"
       width="200"
+      class="Book"
     />
-    <p>
+    <p class="Book">
       The main character must oversee an inspection of a house for magical
       children. #CozyFantasy
     </p>
+</div>
 
     <img
       src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1601307658i/53310061.jpg"
